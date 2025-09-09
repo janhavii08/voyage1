@@ -1,0 +1,239 @@
+/* ------------------- Portfolio ------------------- */
+.portfolio-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+  padding: 60px 80px;
+  background: #fdfdf9;
+}
+
+.portfolio-content h1 {
+  font-size: 3.2rem;
+  font-weight: bold;
+  color: #1d3557;
+  margin-bottom: 20px;
+}
+
+.portfolio-content p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #333;
+  max-width: 600px;
+}
+
+.portfolio-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* ------------------- Design Highlights ------------------- */
+.design-highlights {
+  padding: 60px 80px;
+  background: #fdfdf9;
+  color: #1d3557;
+}
+
+.design-highlights h2 {
+  font-size: 3.2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.design-highlights p {
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+  max-width: none;
+}
+
+.highlight-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.highlight-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.highlight-item .icon {
+  color: #1d3557;
+  flex-shrink: 0;
+}
+
+.highlight-item h3 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+/* ------------------- Stands & Stalls ------------------- */
+.stands-stalls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 80px;
+  background: #fdfdf9;
+}
+
+.content-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 40px;
+  max-width: 1200px;
+  width: 100%;
+}
+
+.image-container img {
+  width: 100%;
+  height: 500px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.text-container h2 {
+  font-size: 3.2rem;
+  font-weight: bold;
+  color: #1d3557;
+  margin-bottom: 20px;
+}
+
+.stand-type {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.stand-type .icon {
+  font-size: 1.8rem;
+}
+
+.stand-type h3 {
+  font-size: 1.2rem;
+  color: #1d3557;
+  margin-bottom: 5px;
+}
+
+.stand-type p {
+  color: #555;
+  line-height: 1.6;
+}
+
+/* ------------------- Contact ------------------- */
+.contact-page {
+  padding: 60px 80px;
+  background: #fdfdf9;
+  color: #1d3557;
+  font-family: Arial, sans-serif;
+}
+
+.contact-page h2 {
+  font-size: 3.2rem;
+  font-weight: bold;
+  margin-bottom: 50px;
+  color: #1d3557;
+  margin-top: 70px;
+}
+
+.contact-page p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.accordion-item {
+  margin-top: 20px;
+  padding-left: 10px;
+  border-left: 3px solid #ddd;
+}
+
+.accordion-item h3 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.accordion-item p {
+  margin-bottom: 70px;
+}
+
+/* ------------------- RESPONSIVE ------------------- */
+@media (max-width: 1024px) {
+  .portfolio-section {
+    grid-template-columns: 1fr;
+    padding: 50px 40px;
+    text-align: center;
+  }
+
+  .portfolio-content h1 {
+    font-size: 2.5rem;
+  }
+
+  .design-highlights h2,
+  .text-container h2,
+  .contact-page h2 {
+    font-size: 2.5rem;
+  }
+
+  .content-wrapper {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .image-container img {
+    height: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .portfolio-section,
+  .design-highlights,
+  .stands-stalls,
+  .contact-page {
+    padding: 40px 20px;
+  }
+
+  .portfolio-content h1,
+  .text-container h2,
+  .design-highlights h2,
+  .contact-page h2 {
+    font-size: 2rem;
+  }
+
+  .highlight-item h3 {
+    font-size: 1.4rem;
+  }
+
+  .contact-page p,
+  .design-highlights p,
+  .stand-type p,
+  .portfolio-content p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .portfolio-content h1,
+  .design-highlights h2,
+  .text-container h2,
+  .contact-page h2 {
+    font-size: 1.6rem;
+  }
+
+  .highlight-item h3 {
+    font-size: 1.2rem;
+  }
+
+  .portfolio-content p,
+  .design-highlights p,
+  .contact-page p {
+    font-size: 0.95rem;
+  }
+}

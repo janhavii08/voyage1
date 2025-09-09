@@ -1,0 +1,559 @@
+.contact-hero {
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: left;
+    justify-content: left;
+    background: #fdfdf9;
+  }
+  
+  .overlay {
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.55); /* Dark overlay */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .contact-content {
+    text-align: left;
+    color: #fff;
+    max-width: 1500px;
+    padding: 20px;
+  }
+  
+  .contact-content h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: white;
+  }
+  
+  .contact-content p {
+    font-size: 1.4rem;
+    line-height: 1.6;
+    color: white;
+  }
+  
+/* 2nd Page */
+.touch-section {
+    width: 100%;
+    height: 800px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 80px;
+    background: #fdfdf9;
+  }
+  
+  .touch-text h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #1d3557;
+    margin-bottom: 30px;
+  }
+  
+  .touch-card {
+    background: #f5f2ea;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+  }
+  
+  .touch-card h3 {
+    font-size: 1.3rem;
+    color: #1d3557;
+    margin-bottom: 10px;
+  }
+  
+  .touch-card p {
+    font-size: 1rem;
+    color: #333;
+    line-height: 1.6;
+  }
+  
+  .touch-image img {
+    width: 100%;
+    height: 600px;
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+  
+/* 3rd Page */
+.general-inquiries {
+    width: 100%;
+    height: 600px;
+    padding: 60px 80px;
+    background: #fdfdf9;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; 
+  }
+  
+  .general-inquiries h2 {
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: #1d3557;
+    margin-bottom: 40px;
+    text-align: left;
+  }
+  
+  .inquiries-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    width: 100%;
+    max-width: 1000px;
+  }
+  
+  .inquiry-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+  }
+  
+  .icon-box {
+    background: #f5f3ef;
+    padding: 15px;
+    border-radius: 8px;
+    flex-shrink: 0;
+  }
+  
+  .icon {
+    font-size: 24px;
+    color: #1d3557;
+  }
+  
+  .content h3 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #1d3557;
+    margin-bottom: 8px;
+  }
+  
+  .content a {
+    color: #1d3557;
+    text-decoration: underline;
+    font-weight: bold;
+  }
+  
+  .content p {
+    font-size: 1.1rem;
+    color: #333;
+    line-height: 1.5;
+  }
+  
+/* 4th Page */
+.sales-booking {
+    width: 100%;
+    height: 600px;
+    padding: 80px;
+    background: #fdfdf9;
+  
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .sales-booking h2 {
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: #1d3557;
+    margin-bottom: 60px;
+  }
+  
+  .sales-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    max-width: 900px;
+  }
+  
+  .sales-item h3 {
+    font-size: 2.4rem;
+    font-weight: bold;
+    color: #1d3557;
+    margin-bottom: 15px;
+  }
+  
+  .sales-item p {
+    font-size: 1.2rem;
+    color: #333;
+    line-height: 1.6;
+  }
+  
+  .sales-item a {
+    color: #1d3557;
+    font-weight: bold;
+    text-decoration: underline;
+  }
+  
+/* 5th Page */
+.custom-design {
+  width: 100%;
+  min-height: 600px;
+  padding: 80px;
+  background: #fdfcf8;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.custom-design h2 {
+  font-size: 3.5rem;
+  font-weight: bold;
+  color: #1d3557;
+  margin-bottom: 60px;
+}
+
+.request-item {
+  margin-bottom: 40px;
+}
+
+.request-item h3 {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #1d3557;
+  margin-bottom: 15px;
+}
+
+.request-item a {
+  color: #1d3557;
+  text-decoration: none;
+}
+
+.request-item a:hover {
+  text-decoration: underline;
+}
+
+.request-item p {
+  font-size: 1.2rem;
+  color: #333;
+  line-height: 1.6;
+  border-left: 3px solid #ddd;
+  padding-left: 15px;
+}
+
+/* 6th Page */
+.visit-showroom {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 80px;
+  background: #fdfcf8;
+  min-height: 100vh;
+  gap: 50px;
+}
+
+.visit-left {
+  flex: 1;
+}
+
+.visit-left img {
+  width: 100%;
+  height: 600px;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.visit-right {
+  flex: 1;
+}
+
+.visit-right h2 {
+  font-size: 3.5rem;
+  color: #1d3557;
+  margin-bottom: 40px;
+  font-weight: bold;
+}
+
+.visit-step {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 30px;
+}
+
+.step-number {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #fff;
+  background: #1d3557;
+  padding: 10px 16px;
+  border-radius: 8px;
+  margin-right: 20px;
+  flex-shrink: 0;
+}
+
+.step-content h3 {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #1d3557;
+  margin-bottom: 10px;
+}
+
+.step-content p {
+  font-size: 1.2rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+.step-content a {
+  color: #1d3557;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/* 7th Page */
+.contact-form-info {
+  background-color: #fdfaf4;
+  padding: 50px;
+  font-family: Arial, sans-serif;
+}
+
+.heading {
+  font-size: 3.5rem;
+  font-weight: bold;
+  color: #004466;
+  margin-bottom: 30px;
+}
+
+.steps-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.step {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.step-number {
+  background: #f4f0e6;
+  color: #004466;
+  font-weight: bold;
+  font-size: 1.5rem;
+  padding: 15px 25px;
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  text-align: center;
+  min-width: 60px;
+}
+
+.step-content h3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 0;
+  color: #222;
+}
+
+.step-content p {
+  font-size: 1.2rem;
+  margin-top: 5px;
+  color: #444;
+}
+
+/* 8th Page */
+.connect-page {
+  width: 100%;
+  min-height: 600px;
+  padding: 80px;
+  background: #fdfcf8;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.connect-page h2 {
+  font-size: 3.5rem;
+  font-weight: bold;
+  color: #1d3557;
+  margin-bottom: 60px;
+  text-align: center;
+}
+
+.connect-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px 80px;
+  max-width: 1000px;
+  width: 100%;
+}
+
+.connect-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.connect-item .icon {
+  color: #1d3557;
+  flex-shrink: 0;
+}
+
+.connect-item h3 {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #1d3557;
+  margin-bottom: 10px;
+}
+
+.connect-item p {
+  font-size: 1.2rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ✅ Responsive Fixes */
+@media (max-width: 1200px) {
+  .contact-content h1 {
+    font-size: 2.8rem;
+  }
+
+  .touch-section,
+  .visit-showroom,
+  .connect-grid,
+  .sales-grid {
+    padding: 40px 50px;
+    gap: 30px;
+  }
+
+  .touch-image img,
+  .visit-left img {
+    height: 450px;
+  }
+}
+
+@media (max-width: 992px) {
+  /* Two-column layouts → Single column */
+  .touch-section,
+  .sales-grid,
+  .visit-showroom,
+  .connect-grid {
+    grid-template-columns: 1fr;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .visit-showroom {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .touch-text,
+  .visit-right,
+  .connect-item {
+    text-align: center;
+  }
+
+  .touch-image img,
+  .visit-left img {
+    height: 350px;
+  }
+
+  .general-inquiries,
+  .sales-booking,
+  .custom-design,
+  .connect-page {
+    padding: 40px 30px;
+  }
+
+  .sales-item h3 {
+    font-size: 2rem;
+  }
+
+  .sales-item p {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-content h1 {
+    font-size: 2.2rem;
+  }
+
+  .contact-content p {
+    font-size: 1rem;
+  }
+
+  .touch-text h2,
+  .general-inquiries h2,
+  .sales-booking h2,
+  .custom-design h2,
+  .visit-right h2,
+  .connect-page h2 {
+    font-size: 2rem;
+  }
+
+  .step-content h3 {
+    font-size: 1.1rem;
+  }
+
+  .connect-grid {
+    gap: 25px;
+  }
+
+  .connect-item h3 {
+    font-size: 1.1rem;
+  }
+
+  .connect-item p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .contact-hero {
+    height: auto;
+    min-height: 80vh;
+    padding: 40px 20px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .contact-content {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .contact-content h1 {
+    font-size: 1.8rem;
+  }
+
+  .contact-content p {
+    font-size: 0.95rem;
+  }
+
+  .touch-section,
+  .visit-showroom,
+  .connect-page {
+    padding: 30px 20px;
+  }
+
+  .visit-left img {
+    height: 250px;
+  }
+
+  .sales-item h3 {
+    font-size: 1.6rem;
+  }
+
+  .sales-item p,
+  .request-item p,
+  .step-content p {
+    font-size: 0.95rem;
+  }
+}

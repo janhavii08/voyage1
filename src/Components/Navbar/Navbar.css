@@ -1,0 +1,108 @@
+/* ================= NAVBAR BASE ================= */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #fffcf6;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo */
+.logo {
+  height: 55px;
+  cursor: pointer;
+}
+
+/* Desktop Menu */
+.menu {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li a {
+  font-size: 18px;
+  color: #333;
+  text-decoration: none;
+  transition: 0.3s;
+  padding: 5px 0;
+}
+
+.menu li a:hover {
+  color: #0077ff;
+}
+
+/* Active Link */
+.menu li a.active {
+  color: #0077ff;
+  font-weight: bold;
+  border-bottom: 2px solid #0077ff;
+}
+
+/* Hamburger (hidden on desktop) */
+.menu-icon {
+  font-size: 28px;
+  cursor: pointer;
+  display: none;
+  color: #333;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  /* Hide desktop menu */
+  .menu {
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: #fffcf6;
+    width: 220px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    border-radius: 6px 0 0 6px;
+  }
+
+  /* Open menu on toggle */
+  .menu.open {
+    display: flex;
+    animation: slideDown 0.3s ease;
+  }
+
+  /* Menu links in mobile */
+  .menu li {
+    margin: 10px 0;
+    width: 100%;
+  }
+
+  .menu li a {
+    display: block;
+    width: 100%;
+    font-size: 16px;
+    padding: 10px 0;
+  }
+
+  /* Show hamburger */
+  .menu-icon {
+    display: block;
+  }
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

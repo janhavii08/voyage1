@@ -1,0 +1,342 @@
+/* ========== Base Styles (Desktop First) ========== */
+.exhibition-section {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  min-height: 100vh;
+  background: #faf9f6;
+  flex-wrap: wrap; /* prevent overflow */
+}
+
+.exhibition-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 4rem;
+}
+
+.exhibition-text h1 {
+  font-size: 3.5rem;
+  color: #12486b;
+  margin-bottom: 1.5rem;
+  line-height: 1.3;
+}
+
+.exhibition-text p {
+  font-size: 1.3rem;
+  color: #444;
+  max-width: 600px;
+}
+
+.exhibition-image {
+  flex: 1;
+  position: relative;
+}
+
+.exhibition-image img {
+  width: 100%;
+  height: 100%;
+  max-height: 90vh; /* limit oversized images */
+  object-fit: cover;
+}
+
+/* 2nd Page */
+.voyage-difference {
+  background: #faf9f6;
+  min-height: 100vh;
+  padding: 4rem 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.voyage-difference h1 {
+  font-size: 2.2rem;
+  color: #12486b;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.cards {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+  max-width: 1100px;
+}
+
+.card {
+  background: #f0ebe2;
+  padding: 2rem;
+  border-radius: 6px;
+  flex: 1 1 45%;
+  min-width: 280px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.card h3 {
+  font-size: 1.2rem;
+  color: #1d2d50;
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+
+.card p {
+  font-size: 1rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* 3rd Page */
+.expertise-section {
+  background: #faf9f6;
+  min-height: 100vh;
+  padding: 4rem 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.expertise-section h1 {
+  font-size: 3.2rem;
+  color: #12486b;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.expertise-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.expertise-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.number-shape {
+  background: #f0ebe2;
+  color: #333;
+  font-weight: bold;
+  font-size: 1.5rem;
+  width: 70px;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  flex-shrink: 0;
+}
+
+.expertise-item .text h3 {
+  font-size: 1.85rem;
+  color: #1d2d50;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+.expertise-item .text p {
+  font-size: 1.3rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* 4th Page */
+.mission-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #faf9f6;
+}
+
+@media (min-width: 768px) {
+  .mission-container {
+    flex-direction: row;
+  }
+}
+
+.mission-left {
+  flex: 1;
+  padding: 4rem 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.mission-left h1 {
+  font-size: 3.2rem;
+  font-weight: bold;
+  color: #12486b;
+  margin-bottom: 2.5rem;
+  line-height: 1.3;
+}
+
+.mission-points {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .mission-points {
+    flex-direction: row;
+    gap: 2rem;
+  }
+}
+
+.mission-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.8rem;
+  max-width: 280px;
+}
+
+.mission-item .icon {
+  font-size: 2rem;
+  color: #12486b;
+}
+
+.mission-item h3 {
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: #1d2d50;
+}
+
+.mission-item p {
+  font-size: 1rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+.mission-right {
+  flex: 1;
+  position: relative;
+}
+
+.mission-right img {
+  width: 100%;
+  height: auto;
+  max-height: 80vh;
+  object-fit: cover;
+}
+
+/* ========== Responsive Breakpoints ========== */
+
+/* Tablets (<= 1024px) */
+@media (max-width: 1024px) {
+  .exhibition-text h1 {
+    font-size: 2.8rem;
+  }
+  .exhibition-text p {
+    font-size: 1.1rem;
+  }
+  .expertise-section h1 {
+    font-size: 2.6rem;
+  }
+  .expertise-item .text h3 {
+    font-size: 1.6rem;
+  }
+  .expertise-item .text p {
+    font-size: 1.1rem;
+  }
+}
+
+/* Mobiles (<= 768px) */
+@media (max-width: 768px) {
+  .exhibition-section {
+    flex-direction: column;
+  }
+  .exhibition-text {
+    padding: 2rem;
+    text-align: center;
+  }
+  .exhibition-text h1 {
+    font-size: 2.2rem;
+  }
+  .exhibition-text p {
+    font-size: 1rem;
+    margin: 0 auto;
+  }
+  .exhibition-image img {
+    height: auto;
+  }
+
+  .cards {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .card {
+    flex: 1 1 100%;
+  }
+
+  .expertise-item {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .number-shape {
+    width: 60px;
+    height: 70px;
+    font-size: 1.2rem;
+  }
+  .expertise-item .text h3 {
+    font-size: 1.4rem;
+  }
+  .expertise-item .text p {
+    font-size: 1rem;
+  }
+
+  .mission-left {
+    padding: 2rem 1rem;
+    text-align: center;
+    align-items: center;
+  }
+  .mission-left h1 {
+    font-size: 2.2rem;
+  }
+  .mission-points {
+    flex-direction: column;
+    align-items: center;
+  }
+  .mission-item {
+    max-width: 100%;
+    text-align: center;
+  }
+  .mission-item h3 {
+    font-size: 1.5rem;
+  }
+}
+
+/* Small Mobiles (<= 480px) */
+@media (max-width: 480px) {
+  .exhibition-text h1 {
+    font-size: 1.8rem;
+  }
+  .exhibition-text p {
+    font-size: 0.95rem;
+  }
+  .voyage-difference h1 {
+    font-size: 1.6rem;
+  }
+  .expertise-section h1 {
+    font-size: 2rem;
+  }
+  .mission-left h1 {
+    font-size: 1.8rem;
+  }
+  .mission-item h3 {
+    font-size: 1.3rem;
+  }
+}
